@@ -67,7 +67,7 @@ export default function Home() {
 
             {/* Footer */}
             <footer className="footer">
-                <p>&copy; {new Date().getFullYear()} DocDelta. All rights reserved.</p>
+                <p>&copy; {new Date().getFullYear()} File Comparator. All rights reserved.</p>
             </footer>
         </div>
     );
