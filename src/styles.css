@@ -559,6 +559,235 @@ a {
     color: #991b1b;
 }
 
+/* Invoice Extractor */
+.invoice-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.page-subtitle {
+    margin: 0.5rem 0 0;
+    color: var(--text-muted);
+    max-width: 680px;
+    color: white;
+}
+
+.page-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #eef2ff;
+    color: var(--primary);
+    padding: 0.75rem 1rem;
+    border-radius: 9999px;
+    font-weight: 600;
+}
+
+.invoice-dropzone {
+    background: white;
+    border: 2px dashed var(--border);
+    border-radius: 1rem;
+    padding: 2.5rem;
+    text-align: center;
+    transition: border-color 0.2s, background 0.2s;
+    margin-bottom: 1.5rem;
+}
+
+.invoice-dropzone.dragging {
+    border-color: var(--primary);
+    background: #eff6ff;
+}
+
+.dropzone-content h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.dropzone-content p {
+    color: var(--text-muted);
+    margin: 0.75rem 0 1.5rem;
+}
+
+.upload-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.4rem;
+    background: var(--primary);
+    color: white;
+    border-radius: 9999px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.status-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 0.75rem;
+    background: var(--border);
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary);
+    transition: width 0.2s ease;
+}
+
+.invoice-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.summary-card {
+    background: white;
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    text-align: left;
+}
+
+.summary-card strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.summary-card span {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.invoice-tabs {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+}
+
+.tab-button {
+    border: 1px solid var(--border);
+    background: white;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+.tab-button.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.table-panel,
+.insights-panel,
+.export-panel,
+.overview-panel {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.95rem 1rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    background: #f8fafc;
+    font-weight: 700;
+}
+
+.insight-card {
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.85rem;
+    background: #ffffff;
+}
+
+.insight-card.empty {
+    justify-content: center;
+    color: var(--text-muted);
+}
+
+.export-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.export-card h2 {
+    margin: 0;
+}
+
+.export-card p {
+    margin: 0.5rem 0 0;
+    color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .status-panel {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .export-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+
 .impact-card.amber {
     background: #fffbeb;
     border-color: #fde68a;
@@ -1266,6 +1495,4 @@ a {
         width: 100%;
         justify-content: center;
     }
-}
-
 }

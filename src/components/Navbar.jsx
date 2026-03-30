@@ -37,6 +37,7 @@ export default function Navbar() {
                                 <Link to="/compare-json-files-online" onClick={closeMenu}>JSON Comparison</Link>
                                 <Link to="/compare-text-files-online" onClick={closeMenu}>Text Comparison</Link>
                                 <Link to="/compare-csv-files-online" onClick={closeMenu}>CSV Comparison</Link>
+                                <Link to="/invoice-extractor" onClick={closeMenu}>Invoice Extractor</Link>
                                 <Link to="/file-diff-checker-free" onClick={closeMenu}>File Diff Checker</Link>
                             </div>
                         )}
